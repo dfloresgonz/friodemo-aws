@@ -1,0 +1,14 @@
+{
+  "dim_cliente": {"cliente_id": "string", "nombre": "string", "dni": "string", "telefono": "string", "correo": "string"},
+  "dim_cliente_ofuscada": {"cliente_id": "string", "nombre": "string", "dni": "string", "telefono": "string", "correo": "string"},
+  "dim_conductor": {"conductor_id": "string", "nombre": "string", "dni": "string", "telefono": "string", "correo": "string"},
+  "dim_conductor_ofuscada": {"conductor_id": "string", "nombre": "string", "dni": "string", "telefono": "string", "correo": "string"},
+  "dim_camion": {"camion": "string", "placa": "string", "modelo": "string", "capacidad_kg": "int", "ultimo_mantenimiento": "string"},
+  "dim_producto": {"producto_id": "string", "producto": "string", "temp_max_c": "int", "precio_soles": "int"},
+  "hecho_viaje": {"viaje": "string", "fecha": "string", "camion": "string", "conductor_id": "string", "destino": "string"},
+  "hecho_excursion": {"fecha": "string", "camion": "string", "minutos_fuera_rango": "int", "temp_max_c": "double", "causa": "string", "valor_perdido_soles": "int"},
+  "pedidos_en_ruta": {"pedido": "string", "camion": "string", "viaje": "string", "destino": "string", "producto": "string", "temp_max_c": "int", "cantidad": "int", "valor_soles": "int", "hora_prometida": "string", "cliente_id": "string"},
+  "operacion_diaria": {"fecha": "string", "entregas": "int", "a_tiempo": "int", "minutos_fuera_rango": "int", "valor_perdido_soles": "int"},
+  "silver_pedidos": {"pedido": "string", "cliente_id": "string", "camion": "string", "viaje": "string", "producto_id": "string", "cantidad": "int", "hora_prometida": "string"},
+  "cuarentena_pedidos": {"pedido": "string", "cliente_id": "string", "camion": "string", "viaje": "string", "producto_id": "string", "cantidad": "int", "hora_prometida": "string", "motivo": "string"}
+}

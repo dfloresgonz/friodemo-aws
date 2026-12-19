@@ -1,0 +1,16 @@
+[server]
+address = "localhost"
+
+[client]
+toolbarMode = "minimal"
+
+[browser]
+gatherUsageStats = false
+
+[theme]
+base = "light"
+primaryColor = "#0b6e8a"
+backgroundColor = "#ffffff"
+secondaryBackgroundColor = "#f3f7f9"
+textColor = "#1f2933"
+font = "sans serif"

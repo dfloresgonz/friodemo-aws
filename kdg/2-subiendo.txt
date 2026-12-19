@@ -1,0 +1,11 @@
+{
+  "flota": "LIMA",
+  "camiones": {
+    "C-03": {"temp": 3.{{random.number(9)}}, "puerta": 0},
+    "C-05": {"temp": 2.{{random.number(9)}}, "puerta": 0},
+    "C-07": {"temp": 4.{{random.number(9)}}, "puerta": 0},
+    "C-09": {"temp": 3.{{random.number(9)}}, "puerta": 0},
+    "C-11": {"temp": 2.{{random.number(9)}}, "puerta": 0},
+    "C-12": {"temp": 6.{{random.number(9)}}, "puerta": 0}
+  }
+}

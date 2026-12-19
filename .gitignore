@@ -1,0 +1,49 @@
+# Entorno y datos locales
+.venv/
+venv/
+.local/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+*.log
+
+# Contraseñas y credenciales
+.env
+.env.*
+!.env.example
+secrets.toml
+credentials*
+*.pem
+*.key
+
+# Terraform: el estado y los planes guardan contraseñas.
+# .terraform.lock.hcl sí se sube: fija las versiones de los proveedores.
+.terraform/
+.build/
+*.tfstate
+*.tfstate.*
+*.tfplan
+*.tfvars
+*.tfvars.json
+crash*.log
+
+# Paquetes y material de trabajo
+*.zip
+*.pptx
+*.pdf
+*.drawio
+*.bak
+*.mp4
+
+# Editores, asistentes y sistema operativo
+.vscode/
+.idea/
+.cursor/
+.claude/
+.gemini/
+.aider*
+CLAUDE*.md
+AGENTS.md
+GEMINI.md
+.DS_Store
