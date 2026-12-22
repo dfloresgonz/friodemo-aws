@@ -31,7 +31,6 @@ crash*.log
 # Paquetes y material de trabajo
 *.zip
 *.pptx
-*.pdf
 *.drawio
 *.bak
 *.mp4
